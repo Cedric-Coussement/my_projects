@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "BibJe_Coussement_Cedric_Final/1.0.0": {
+        "runtime": {
+          "BibJe_Coussement_Cedric_Final.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BibJe_Coussement_Cedric_Final/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

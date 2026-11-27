@@ -1,0 +1,28 @@
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\bin\Debug\net8.0\Deelopdracht 3.exe
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\bin\Debug\net8.0\Deelopdracht 3.deps.json
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\bin\Debug\net8.0\Deelopdracht 3.runtimeconfig.json
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\bin\Debug\net8.0\Deelopdracht 3.dll
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\bin\Debug\net8.0\Deelopdracht 3.pdb
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.AssemblyInfoInputs.cache
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.AssemblyInfo.cs
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.csproj.CoreCompileInputs.cache
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.dll
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\refint\Deelopdracht 3.dll
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.pdb
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.genruntimeconfig.cache
+C:\Users\Cedric\Downloads\Deelopdracht 3\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\ref\Deelopdracht 3.dll
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\bin\Debug\net8.0\Deelopdracht 3.exe
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\bin\Debug\net8.0\Deelopdracht 3.deps.json
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\bin\Debug\net8.0\Deelopdracht 3.runtimeconfig.json
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\bin\Debug\net8.0\Deelopdracht 3.dll
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\bin\Debug\net8.0\Deelopdracht 3.pdb
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.AssemblyInfoInputs.cache
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.AssemblyInfo.cs
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.csproj.CoreCompileInputs.cache
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.dll
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\refint\Deelopdracht 3.dll
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.pdb
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\Deelopdracht 3.genruntimeconfig.cache
+C:\Users\Cedric\Downloads\Deelopdracht 3 Final\Deelopdracht 3\Deelopdracht 3\obj\Debug\net8.0\ref\Deelopdracht 3.dll

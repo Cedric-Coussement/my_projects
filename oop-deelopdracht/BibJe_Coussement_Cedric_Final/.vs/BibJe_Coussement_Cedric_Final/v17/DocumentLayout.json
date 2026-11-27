@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\myclassdiagram.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\myclassdiagram.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\readingroomitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\readingroomitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\ilendable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\ilendable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\invalidisbnexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\invalidisbnexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\language.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\language.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\newspaper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\newspaper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|c:\\users\\cedric\\downloads\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\bibje_coussement_cedric_final\\emptyvalueexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0DA6FC-DAA1-4CFE-9A90-CC3F106D5190}|BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final.csproj|solutionrelative:bibje_coussement_cedric_final\\emptyvalueexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 194,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "myClassDiagram.cd",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\myClassDiagram.cd",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\myClassDiagram.cd",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\myClassDiagram.cd",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\myClassDiagram.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2025-11-29T17:09:47.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReadingRoomItem.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\ReadingRoomItem.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\ReadingRoomItem.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\ReadingRoomItem.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\ReadingRoomItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T13:21:58.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NewsPaper.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\NewsPaper.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\NewsPaper.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\NewsPaper.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\NewsPaper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T13:21:55.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Language.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Language.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\Language.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Language.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\Language.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T13:21:53.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InvalidIsbnException.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\InvalidIsbnException.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\InvalidIsbnException.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\InvalidIsbnException.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\InvalidIsbnException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T13:21:51.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ILendable.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\ILendable.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\ILendable.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\ILendable.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\ILendable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T13:21:51.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Genre.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\Genre.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Genre.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T13:21:49.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Library.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Library.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\Library.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Library.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\Library.cs",
+              "ViewState": "AgIAACkBAAAAAAAAAAAiwEEBAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T12:41:10.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Book.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\Book.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Book.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\Book.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAcwBwBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T12:15:53.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Magazine.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\Magazine.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Magazine.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\Magazine.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T11:41:07.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Program.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\Program.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\Program.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T11:30:34.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmptyValueException.cs",
+              "DocumentMoniker": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\EmptyValueException.cs",
+              "RelativeDocumentMoniker": "BibJe_Coussement_Cedric_Final\\EmptyValueException.cs",
+              "ToolTip": "C:\\Users\\Cedric\\Downloads\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\BibJe_Coussement_Cedric_Final\\EmptyValueException.cs",
+              "RelativeToolTip": "BibJe_Coussement_Cedric_Final\\EmptyValueException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:57:54.681Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
